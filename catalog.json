@@ -1,0 +1,54 @@
+{
+  "themes": [
+    {
+      "id": "emerald-matrix",
+      "name": "Emerald Matrix",
+      "tag": "Matrix HUD",
+      "desc": "Phosphor green tactical interface with glitch startup and square corners.",
+      "author": "abhi0-tech",
+      "version": "1.0.0",
+      "createdAt": "2026-12-02T12:00:00Z",
+      "updatedAt": "2026-12-02T12:00:00Z",
+      "downloads": 0,
+      "accent": "#00ff88",
+      "secondaryAccent": "#00cc66",
+      "bg": "#030a06",
+      "surface": "rgba(4, 14, 9, 0.92)",
+      "radius": "square",
+      "font": "mono",
+      "logoEffect": "glitch",
+      "subtitle": "// MATRIX_CONTROL",
+      "palettes": [
+        { "name": "Phosphor Green", "hex": "#00ff88" },
+        { "name": "Acid Lime", "hex": "#a3ff12" },
+        { "name": "Mint Core", "hex": "#2dd4bf" }
+      ],
+      "allowCustomColor": true
+    },
+    {
+      "id": "solar-flare",
+      "name": "Solar Flare",
+      "tag": "Molten Glass",
+      "desc": "Warm amber and crimson glass theme with smooth breathing startup.",
+      "author": "abhi0-tech",
+      "version": "1.0.0",
+      "createdAt": "2026-12-01T12:00:00Z",
+      "updatedAt": "2026-12-02T10:00:00Z",
+      "downloads": 0,
+      "accent": "#ff7a00",
+      "secondaryAccent": "#ff2e63",
+      "bg": "#0a0403",
+      "surface": "rgba(18, 8, 6, 0.92)",
+      "radius": "rounded",
+      "font": "sans",
+      "logoEffect": "breathe",
+      "subtitle": "THERMAL OVERDRIVE",
+      "palettes": [
+        { "name": "Solar Amber", "hex": "#ff7a00" },
+        { "name": "Crimson Heat", "hex": "#ff2e63" },
+        { "name": "Gold Core", "hex": "#fbbf24" }
+      ],
+      "allowCustomColor": true
+    }
+  ]
+}

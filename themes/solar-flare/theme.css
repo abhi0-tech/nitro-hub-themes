@@ -1,0 +1,12 @@
+/* Optional custom CSS scoped to Solar Flare */
+[data-theme="solar-flare"] .rounded-2xl {
+  border-color: rgba(255, 122, 0, 0.22) !important;
+}
+
+[data-theme="solar-flare"] ::-webkit-scrollbar-thumb {
+  background: rgba(255, 122, 0, 0.35);
+}
+
+[data-theme="solar-flare"] ::-webkit-scrollbar-thumb:hover {
+  background: #ff2e63;
+}
